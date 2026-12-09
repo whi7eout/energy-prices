@@ -1,294 +1,294 @@
 {
-  "surveyDate": "2026-11-30",
+  "surveyDate": "2026-12-07",
   "source": "資源エネルギー庁 石油製品価格調査",
   "prices": {
     "北海道": {
-      "regular": 171.2,
-      "highOctane": 182.7,
-      "diesel": 161.8,
-      "kerosene": 156.83
+      "regular": 172.6,
+      "highOctane": 184.2,
+      "diesel": 163.2,
+      "kerosene": 157.44
     },
     "青森県": {
-      "regular": 167.2,
-      "highOctane": 178.2,
-      "diesel": 157.9,
-      "kerosene": 147.83
+      "regular": 168.7,
+      "highOctane": 179.6,
+      "diesel": 159.2,
+      "kerosene": 149.0
     },
     "岩手県": {
-      "regular": 164.6,
-      "highOctane": 175.4,
-      "diesel": 154.6,
-      "kerosene": 143.72
+      "regular": 166.4,
+      "highOctane": 177.2,
+      "diesel": 156.8,
+      "kerosene": 145.61
     },
     "宮城県": {
-      "regular": 162.8,
-      "highOctane": 173.8,
-      "diesel": 154.0,
-      "kerosene": 142.44
+      "regular": 165.4,
+      "highOctane": 176.5,
+      "diesel": 156.5,
+      "kerosene": 143.89
     },
     "秋田県": {
-      "regular": 169.0,
-      "highOctane": 180.0,
-      "diesel": 160.8,
-      "kerosene": 145.5
+      "regular": 170.8,
+      "highOctane": 181.8,
+      "diesel": 162.6,
+      "kerosene": 147.28
     },
     "山形県": {
-      "regular": 177.2,
-      "highOctane": 188.2,
-      "diesel": 167.7,
-      "kerosene": 144.17
+      "regular": 179.2,
+      "highOctane": 190.1,
+      "diesel": 169.8,
+      "kerosene": 146.5
     },
     "福島県": {
-      "regular": 170.2,
-      "highOctane": 181.2,
-      "diesel": 158.7,
-      "kerosene": 146.22
-    },
-    "茨城県": {
-      "regular": 166.1,
-      "highOctane": 177.3,
-      "diesel": 156.0,
-      "kerosene": 142.17
-    },
-    "栃木県": {
-      "regular": 169.8,
-      "highOctane": 181.0,
-      "diesel": 160.8,
-      "kerosene": 145.89
-    },
-    "群馬県": {
-      "regular": 170.3,
-      "highOctane": 181.5,
-      "diesel": 160.1,
-      "kerosene": 142.56
-    },
-    "埼玉県": {
-      "regular": 164.5,
-      "highOctane": 175.4,
-      "diesel": 153.9,
-      "kerosene": 140.22
-    },
-    "千葉県": {
-      "regular": 167.2,
-      "highOctane": 177.8,
-      "diesel": 155.7,
-      "kerosene": 142.89
-    },
-    "東京都": {
-      "regular": 169.2,
-      "highOctane": 179.1,
-      "diesel": 157.0,
-      "kerosene": 147.67
-    },
-    "神奈川県": {
-      "regular": 167.6,
-      "highOctane": 178.6,
-      "diesel": 155.6,
-      "kerosene": 143.61
-    },
-    "新潟県": {
-      "regular": 171.4,
-      "highOctane": 182.6,
-      "diesel": 163.5,
-      "kerosene": 147.78
-    },
-    "富山県": {
-      "regular": 171.4,
-      "highOctane": 183.0,
-      "diesel": 163.2,
-      "kerosene": 144.0
-    },
-    "石川県": {
-      "regular": 168.8,
-      "highOctane": 179.3,
-      "diesel": 157.9,
-      "kerosene": 140.5
-    },
-    "福井県": {
-      "regular": 174.1,
-      "highOctane": 185.8,
-      "diesel": 164.5,
-      "kerosene": 146.39
-    },
-    "山梨県": {
-      "regular": 168.5,
-      "highOctane": 179.6,
-      "diesel": 156.0,
-      "kerosene": 139.67
-    },
-    "長野県": {
-      "regular": 176.5,
-      "highOctane": 187.6,
-      "diesel": 166.1,
-      "kerosene": 143.0
-    },
-    "岐阜県": {
-      "regular": 169.3,
-      "highOctane": 180.5,
-      "diesel": 157.4,
-      "kerosene": 140.22
-    },
-    "静岡県": {
-      "regular": 171.4,
-      "highOctane": 182.5,
-      "diesel": 159.3,
+      "regular": 172.0,
+      "highOctane": 183.1,
+      "diesel": 160.5,
       "kerosene": 147.22
     },
-    "愛知県": {
-      "regular": 163.8,
-      "highOctane": 175.2,
-      "diesel": 154.0,
-      "kerosene": 142.5
+    "茨城県": {
+      "regular": 168.0,
+      "highOctane": 179.1,
+      "diesel": 157.9,
+      "kerosene": 143.78
     },
-    "三重県": {
-      "regular": 168.4,
-      "highOctane": 179.6,
-      "diesel": 159.5,
-      "kerosene": 140.61
+    "栃木県": {
+      "regular": 172.0,
+      "highOctane": 183.1,
+      "diesel": 162.9,
+      "kerosene": 148.11
     },
-    "滋賀県": {
-      "regular": 169.8,
-      "highOctane": 180.9,
-      "diesel": 159.0,
-      "kerosene": 140.89
+    "群馬県": {
+      "regular": 171.6,
+      "highOctane": 183.0,
+      "diesel": 162.1,
+      "kerosene": 144.67
     },
-    "京都府": {
-      "regular": 172.6,
-      "highOctane": 183.9,
-      "diesel": 159.3,
-      "kerosene": 145.33
-    },
-    "大阪府": {
-      "regular": 170.3,
-      "highOctane": 181.6,
-      "diesel": 158.7,
-      "kerosene": 142.56
-    },
-    "兵庫県": {
-      "regular": 166.3,
-      "highOctane": 177.0,
-      "diesel": 156.8,
-      "kerosene": 141.67
-    },
-    "奈良県": {
-      "regular": 167.3,
-      "highOctane": 178.0,
-      "diesel": 156.8,
-      "kerosene": 143.22
-    },
-    "和歌山県": {
-      "regular": 167.6,
-      "highOctane": 179.3,
-      "diesel": 156.8,
-      "kerosene": 142.0
-    },
-    "鳥取県": {
-      "regular": 175.8,
-      "highOctane": 186.7,
-      "diesel": 166.3,
-      "kerosene": 146.44
-    },
-    "島根県": {
-      "regular": 175.1,
-      "highOctane": 186.5,
-      "diesel": 167.8,
-      "kerosene": 147.06
-    },
-    "岡山県": {
-      "regular": 169.0,
-      "highOctane": 180.0,
-      "diesel": 159.0,
-      "kerosene": 142.94
-    },
-    "広島県": {
-      "regular": 168.6,
-      "highOctane": 179.5,
-      "diesel": 159.4,
-      "kerosene": 142.0
-    },
-    "山口県": {
-      "regular": 168.1,
-      "highOctane": 178.4,
-      "diesel": 159.6,
+    "埼玉県": {
+      "regular": 166.9,
+      "highOctane": 177.8,
+      "diesel": 156.5,
       "kerosene": 141.5
     },
-    "徳島県": {
-      "regular": 166.7,
-      "highOctane": 177.4,
-      "diesel": 152.4,
-      "kerosene": 137.44
+    "千葉県": {
+      "regular": 169.6,
+      "highOctane": 180.3,
+      "diesel": 157.9,
+      "kerosene": 144.89
     },
-    "香川県": {
-      "regular": 170.8,
-      "highOctane": 182.0,
-      "diesel": 158.7,
-      "kerosene": 141.94
+    "東京都": {
+      "regular": 172.1,
+      "highOctane": 181.8,
+      "diesel": 160.5,
+      "kerosene": 150.11
     },
-    "愛媛県": {
+    "神奈川県": {
+      "regular": 169.0,
+      "highOctane": 180.0,
+      "diesel": 157.2,
+      "kerosene": 145.61
+    },
+    "新潟県": {
+      "regular": 172.8,
+      "highOctane": 184.0,
+      "diesel": 164.9,
+      "kerosene": 149.33
+    },
+    "富山県": {
+      "regular": 173.5,
+      "highOctane": 185.1,
+      "diesel": 165.2,
+      "kerosene": 145.61
+    },
+    "石川県": {
+      "regular": 169.5,
+      "highOctane": 180.0,
+      "diesel": 158.6,
+      "kerosene": 141.61
+    },
+    "福井県": {
+      "regular": 175.3,
+      "highOctane": 187.0,
+      "diesel": 165.4,
+      "kerosene": 147.33
+    },
+    "山梨県": {
+      "regular": 169.4,
+      "highOctane": 180.5,
+      "diesel": 157.0,
+      "kerosene": 140.78
+    },
+    "長野県": {
+      "regular": 178.3,
+      "highOctane": 189.5,
+      "diesel": 167.8,
+      "kerosene": 144.61
+    },
+    "岐阜県": {
+      "regular": 171.9,
+      "highOctane": 183.0,
+      "diesel": 160.0,
+      "kerosene": 142.78
+    },
+    "静岡県": {
+      "regular": 172.8,
+      "highOctane": 183.9,
+      "diesel": 160.6,
+      "kerosene": 148.0
+    },
+    "愛知県": {
+      "regular": 165.9,
+      "highOctane": 177.5,
+      "diesel": 156.2,
+      "kerosene": 144.5
+    },
+    "三重県": {
+      "regular": 170.6,
+      "highOctane": 181.1,
+      "diesel": 161.7,
+      "kerosene": 142.06
+    },
+    "滋賀県": {
+      "regular": 172.0,
+      "highOctane": 183.1,
+      "diesel": 161.0,
+      "kerosene": 142.5
+    },
+    "京都府": {
+      "regular": 174.7,
+      "highOctane": 186.1,
+      "diesel": 162.1,
+      "kerosene": 148.22
+    },
+    "大阪府": {
+      "regular": 172.5,
+      "highOctane": 184.1,
+      "diesel": 161.5,
+      "kerosene": 144.11
+    },
+    "兵庫県": {
+      "regular": 166.8,
+      "highOctane": 178.0,
+      "diesel": 157.4,
+      "kerosene": 143.06
+    },
+    "奈良県": {
+      "regular": 169.3,
+      "highOctane": 180.0,
+      "diesel": 158.8,
+      "kerosene": 144.67
+    },
+    "和歌山県": {
+      "regular": 169.7,
+      "highOctane": 181.6,
+      "diesel": 159.6,
+      "kerosene": 144.78
+    },
+    "鳥取県": {
+      "regular": 178.2,
+      "highOctane": 189.1,
+      "diesel": 169.2,
+      "kerosene": 148.89
+    },
+    "島根県": {
+      "regular": 176.8,
+      "highOctane": 188.4,
+      "diesel": 169.7,
+      "kerosene": 148.89
+    },
+    "岡山県": {
+      "regular": 170.4,
+      "highOctane": 181.3,
+      "diesel": 159.9,
+      "kerosene": 144.06
+    },
+    "広島県": {
       "regular": 170.1,
-      "highOctane": 181.0,
-      "diesel": 159.4,
-      "kerosene": 144.72
+      "highOctane": 181.1,
+      "diesel": 161.0,
+      "kerosene": 143.83
     },
-    "高知県": {
-      "regular": 174.3,
-      "highOctane": 184.5,
+    "山口県": {
+      "regular": 169.7,
+      "highOctane": 180.0,
       "diesel": 161.3,
       "kerosene": 142.78
     },
+    "徳島県": {
+      "regular": 168.2,
+      "highOctane": 179.0,
+      "diesel": 153.8,
+      "kerosene": 138.11
+    },
+    "香川県": {
+      "regular": 173.4,
+      "highOctane": 184.7,
+      "diesel": 160.8,
+      "kerosene": 143.89
+    },
+    "愛媛県": {
+      "regular": 171.2,
+      "highOctane": 182.2,
+      "diesel": 160.2,
+      "kerosene": 145.89
+    },
+    "高知県": {
+      "regular": 175.5,
+      "highOctane": 185.7,
+      "diesel": 162.4,
+      "kerosene": 144.0
+    },
     "福岡県": {
-      "regular": 169.3,
-      "highOctane": 180.0,
-      "diesel": 158.5,
-      "kerosene": 139.44
+      "regular": 171.6,
+      "highOctane": 182.6,
+      "diesel": 160.8,
+      "kerosene": 141.83
     },
     "佐賀県": {
-      "regular": 168.0,
-      "highOctane": 178.9,
-      "diesel": 157.2,
-      "kerosene": 143.78
+      "regular": 169.8,
+      "highOctane": 180.7,
+      "diesel": 159.9,
+      "kerosene": 147.17
     },
     "長崎県": {
-      "regular": 179.3,
-      "highOctane": 189.6,
-      "diesel": 172.5,
-      "kerosene": 147.78
+      "regular": 179.5,
+      "highOctane": 190.4,
+      "diesel": 171.6,
+      "kerosene": 149.22
     },
     "熊本県": {
-      "regular": 169.3,
-      "highOctane": 179.8,
-      "diesel": 158.9,
-      "kerosene": 143.17
+      "regular": 171.3,
+      "highOctane": 181.6,
+      "diesel": 160.7,
+      "kerosene": 145.22
     },
     "大分県": {
-      "regular": 171.2,
-      "highOctane": 182.3,
-      "diesel": 160.0,
-      "kerosene": 143.0
+      "regular": 172.8,
+      "highOctane": 184.1,
+      "diesel": 163.5,
+      "kerosene": 145.0
     },
     "宮崎県": {
-      "regular": 173.9,
-      "highOctane": 184.8,
-      "diesel": 162.5,
-      "kerosene": 147.72
+      "regular": 176.0,
+      "highOctane": 186.6,
+      "diesel": 164.3,
+      "kerosene": 150.17
     },
     "鹿児島県": {
-      "regular": 178.0,
-      "highOctane": 188.1,
-      "diesel": 168.6,
-      "kerosene": 151.67
+      "regular": 179.4,
+      "highOctane": 188.9,
+      "diesel": 170.7,
+      "kerosene": 153.33
     },
     "沖縄県": {
-      "regular": 178.9,
-      "highOctane": 184.9,
-      "diesel": 166.6,
-      "kerosene": 162.72
+      "regular": 180.8,
+      "highOctane": 186.1,
+      "diesel": 169.2,
+      "kerosene": 165.28
     }
   },
   "national": {
-    "regular": 170.0,
-    "highOctane": 180.8,
-    "diesel": 159.5,
-    "kerosene": 144.33
+    "regular": 171.8,
+    "highOctane": 182.7,
+    "diesel": 161.5,
+    "kerosene": 146.11
   }
 }
