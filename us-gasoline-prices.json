@@ -1,90 +1,90 @@
 {
-  "surveyDate": "2026-12-07",
+  "surveyDate": "2026-12-14",
   "source": "U.S. Energy Information Administration (EIA), Weekly Retail Gasoline and Diesel Prices",
   "sourceUrl": "https://www.eia.gov/petroleum/gasdiesel/",
   "unit": "USD per gallon",
-  "fetchedAt": "2026-12-09T22:15:45+00:00",
+  "fetchedAt": "2026-12-16T17:52:20+00:00",
   "prices": {
     "US": {
-      "regular": 3.464,
-      "premium": 4.504,
+      "regular": 3.393,
+      "premium": 4.421,
       "diesel": 5.905
     },
     "CA": {
-      "regular": 5.132,
-      "premium": 5.617,
+      "regular": 5.051,
+      "premium": 5.536,
       "diesel": 7.665
     },
     "CO": {
-      "regular": 3.104,
-      "premium": 3.816
+      "regular": 2.988,
+      "premium": 3.718
     },
     "FL": {
-      "regular": 3.358,
-      "premium": 4.172
+      "regular": 3.261,
+      "premium": 4.06
     },
     "MA": {
-      "regular": 3.449,
-      "premium": 4.514
+      "regular": 3.354,
+      "premium": 4.412
     },
     "MN": {
-      "regular": 3.181,
-      "premium": 4.097
+      "regular": 3.076,
+      "premium": 3.98
     },
     "NY": {
-      "regular": 3.677,
-      "premium": 4.552
+      "regular": 3.601,
+      "premium": 4.475
     },
     "OH": {
-      "regular": 2.824,
-      "premium": 3.996
+      "regular": 2.831,
+      "premium": 3.983
     },
     "TX": {
-      "regular": 2.948,
-      "premium": 3.838
+      "regular": 2.886,
+      "premium": 3.767
     },
     "WA": {
-      "regular": 4.281,
-      "premium": 4.846
+      "regular": 4.136,
+      "premium": 4.683
     },
     "PADD1": {
-      "regular": 3.425,
-      "premium": 4.348,
+      "regular": 3.346,
+      "premium": 4.261,
       "diesel": 5.759
     },
     "PADD1A": {
-      "regular": 3.511,
-      "premium": 4.567,
+      "regular": 3.411,
+      "premium": 4.461,
       "diesel": 6.184
     },
     "PADD1B": {
-      "regular": 3.704,
-      "premium": 4.562,
+      "regular": 3.603,
+      "premium": 4.46,
       "diesel": 6.26
     },
     "PADD1C": {
-      "regular": 3.232,
-      "premium": 4.134,
+      "regular": 3.172,
+      "premium": 4.062,
       "diesel": 5.53
     },
     "PADD2": {
-      "regular": 3.166,
-      "premium": 4.264,
+      "regular": 3.13,
+      "premium": 4.219,
       "diesel": 5.926
     },
     "PADD3": {
-      "regular": 3.003,
-      "premium": 3.899,
+      "regular": 2.944,
+      "premium": 3.83,
       "diesel": 5.52
     },
     "PADD4": {
-      "regular": 3.26,
-      "premium": 3.905,
+      "regular": 3.098,
+      "premium": 3.752,
       "diesel": 5.992
     },
     "PADD5": {
-      "regular": 4.614,
-      "premium": 5.308,
+      "regular": 4.511,
+      "premium": 5.208,
       "diesel": 6.908
     },
     "PADD5XCA": {
@@ -92,8 +92,8 @@
     }
   },
   "national": {
-    "regular": 3.464,
-    "premium": 4.504,
+    "regular": 3.393,
+    "premium": 4.421,
     "diesel": 5.905
   }
 }
