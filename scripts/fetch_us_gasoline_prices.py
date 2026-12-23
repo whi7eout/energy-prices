@@ -24,7 +24,7 @@ import xlrd
 
 GASOLINE_URL = "https://www.eia.gov/petroleum/gasdiesel/xls/pswrgvwall.xls"
 DIESEL_URL = "https://www.eia.gov/petroleum/gasdiesel/xls/psw18vwall.xls"
-HEADERS = {"User-Agent": "Mozilla/5.0 (energy-prices updater)"}
+HEADERS = {"User-Agent": "energy-prices/1.0 (+https://github.com/whi7eout/energy-prices)"}
 
 # ソースキーの地域サフィックス → 出力コード
 AREA_CODES = {

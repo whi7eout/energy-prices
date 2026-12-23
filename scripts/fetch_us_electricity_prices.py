@@ -17,7 +17,7 @@ import urllib.request
 import openpyxl
 
 XLSX_URL = "https://www.eia.gov/electricity/monthly/xls/table_5_06_a.xlsx"
-HEADERS = {"User-Agent": "Mozilla/5.0 (energy-prices updater)"}
+HEADERS = {"User-Agent": "energy-prices/1.0 (+https://github.com/whi7eout/energy-prices)"}
 
 STATE_CODES = {
     "Alabama": "AL", "Alaska": "AK", "Arizona": "AZ", "Arkansas": "AR",
